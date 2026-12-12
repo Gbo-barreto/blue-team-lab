@@ -26,7 +26,7 @@ Este repositório é o diário de um plano de estudos de 24 semanas. Cada sessã
 
 | Semanas | Fase | Entrega | Status |
 |---|---|---|---|
-| 0 | Preparação | Contas, 2FA e este repositório | 🔄 |
+| 0 | Preparação | Contas, 2FA e este repositório | ✅ |
 | 1–4 | Redes e Linux | Análise de tráfego e de logs de login no Linux | ⏳ |
 | 5–8 | Windows e logs | Eventos 4624/4625 e telemetria com Sysmon | ⏳ |
 | 9–16 | SOC na prática | Wazuh funcionando, detecções mapeadas no MITRE ATT&CK e relatório de incidente | ⏳ |
